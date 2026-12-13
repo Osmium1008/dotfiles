@@ -8,7 +8,7 @@ defaultBranch = master
 [user]
 name = Osmium_1008
 email = osmium1008@gmail.com
-signingkey = 527920E8
+#signingkey = 527920E8
 
 [alias]
 comend = commit --amend --no-edit
@@ -30,14 +30,14 @@ remote = red
 [color "status"]
 added = green
 changed = yellow
-ntracked = red
+untracked = red
 
 [pull]
 rebase = false
 
 [core]
 autocrlf = input
-editor = emacs
+editor = nvim
 pager = delta
 
 [push]
@@ -58,5 +58,6 @@ features = catppuccin-latte
 [merge]
 conflictStyle = zdiff3
 
-[commit]
-gpgsign = true
+#[commit]
+#gpgsign = true
+

@@ -1,5 +1,9 @@
 set -g theme_display_virtualenv yes
 set -g theme_display_user yes
+set -g theme_display_ruby no
+set -g theme_display_nvm no
+set -g theme_display_k8s_context no
+#set -g theme_display_git_dirty no
 set -g theme_title_display_user yes
 set -g theme_display_hostname yes
 set -g theme_display_sudo_user yes
@@ -40,3 +44,4 @@ if type -q fcitx5-remote
 and test $TERM != linux
    fcitx5-remote -s keyboard-us
 end
+
